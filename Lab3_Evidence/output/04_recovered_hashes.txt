@@ -1,0 +1,2 @@
+9fe241d0dde27e83442010b3eee5ad32  /home/kali/WADF202/Lab3/tsk/Billing_Letter_recovered.doc
+18e391549e4a8bc990b264f590fb33bb  /home/kali/WADF202/Lab3/tsk/confirmation_recovered.txt

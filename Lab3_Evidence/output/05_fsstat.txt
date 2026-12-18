@@ -1,0 +1,25 @@
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: FAT16
+
+OEM Name: MSDOS5.0
+Volume ID: 0x94105672
+Volume Label (Boot Sector): NO NAME    
+Volume Label (Root Directory): USB        
+File System Type Label: FAT16   
+
+Sectors before file system: 128
+
+File System Layout (in sectors)
+Total Range: 0 - 243583
+* Reserved: 0 - 3
+** Boot Sector: 0
+* FAT 0: 4 - 241
+* FAT 1: 242 - 479
+* Data Area: 480 - 243583
+** Root Directory: 480 - 511
+** Cluster Area: 512 - 243583
+
+METADATA INFORMATION
+--------------------------------------------
+Range: 2 - 3889670

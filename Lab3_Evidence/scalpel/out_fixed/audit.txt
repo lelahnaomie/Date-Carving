@@ -1,0 +1,33 @@
+
+Scalpel version 1.60 audit file
+Started at Fri Dec 18 01:20:39 2026
+Command line:
+scalpel -c scalpel.conf -o out_fixed ../usb/usb_fat_carving.001 
+
+Output directory: /home/kali/WADF202/Lab3/scalpel/out_fixed
+Configuration file: scalpel.conf
+
+Opening target "/home/kali/WADF202/Lab3/usb/usb_fat_carving.001"
+
+The following files were carved:
+File		  Start			Chop		Length		Extracted From
+00000010.jpg      3796992		NO            99347		usb_fat_carving.001
+00000009.jpg       425822		NO            85046		usb_fat_carving.001
+00000008.jpg       335872		NO            85046		usb_fat_carving.001
+00000002.jpg      6938624		NO             2510		usb_fat_carving.001
+00000001.jpg      5285888		NO             6704		usb_fat_carving.001
+00000000.jpg      3897344		NO             3672		usb_fat_carving.001
+00000006.jpg     19638272		NO             5231		usb_fat_carving.001
+00000005.jpg     17121280		NO             7143		usb_fat_carving.001
+00000004.jpg     15427584		NO             6132		usb_fat_carving.001
+00000003.jpg     12881920		NO             3417		usb_fat_carving.001
+00000007.jpg     21358592		NO             4635		usb_fat_carving.001
+00000016.jpg     36671488		NO           292225		usb_fat_carving.001
+00000015.jpg     36571136		NO            99277		usb_fat_carving.001
+00000014.jpg     36393610		NO             2268		usb_fat_carving.001
+00000013.jpg     36352448		NO             2946		usb_fat_carving.001
+00000012.jpg     35590996		NO            13715		usb_fat_carving.001
+00000011.jpg     35350242		NO           239079		usb_fat_carving.001
+
+
+Completed at Fri Dec 18 01:20:39 2026
